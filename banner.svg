@@ -1,22 +1,47 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="AI Video Dubbing System">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-label="AI Video Dubbing System">
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#030d18"/><stop offset="0.55" stop-color="#07263f"/><stop offset="1" stop-color="#04182c"/></linearGradient>
-    <linearGradient id="t" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#22d3ee"/><stop offset="0.55" stop-color="#e0f7ff"/><stop offset="1" stop-color="#38bdf8"/></linearGradient>
-    <style>.f{animation:floatY 5s ease-in-out infinite}.f2{animation:floatY 7s ease-in-out infinite reverse}@keyframes floatY{0%,100%{transform:translateY(0)}50%{transform:translateY(-12px)}}.bar{animation:eq 1.2s ease-in-out infinite alternate;transform-origin:center}@keyframes eq{from{transform:scaleY(.35)}to{transform:scaleY(1)}}</style>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#020617"/><stop offset="0.5" stop-color="#082f49"/><stop offset="1" stop-color="#0c4a6e"/></linearGradient>
+    <linearGradient id="t" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#22d3ee"/><stop offset="0.55" stop-color="#f0fbff"/><stop offset="1" stop-color="#38bdf8"/></linearGradient>
+    <radialGradient id="g1" cx="0.15" cy="0.1" r="0.5"><stop offset="0" stop-color="#22d3ee" stop-opacity="0.35"/><stop offset="1" stop-color="#22d3ee" stop-opacity="0"/></radialGradient>
+    <radialGradient id="g2" cx="0.88" cy="0.95" r="0.5"><stop offset="0" stop-color="#38bdf8" stop-opacity="0.3"/><stop offset="1" stop-color="#38bdf8" stop-opacity="0"/></radialGradient>
+    <style>
+      .bar{animation:eq 1.2s ease-in-out infinite alternate;transform-box:fill-box;transform-origin:center}
+      @keyframes eq{from{transform:scaleY(.35)}to{transform:scaleY(1)}}
+      .shine{animation:shine 4s ease-in-out infinite}
+      @keyframes shine{0%{transform:translateX(-500px) skewX(-18deg)}55%,100%{transform:translateX(1500px) skewX(-18deg)}}
+      .float{animation:floatY 6s ease-in-out infinite}
+      @keyframes floatY{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+    </style>
+    <clipPath id="clip"><rect x="12" y="12" width="1176" height="316" rx="24"/></clipPath>
   </defs>
-  <rect width="1200" height="320" fill="url(#bg)"/>
-  <rect x="10" y="10" width="1180" height="300" rx="22" fill="none" stroke="#164e63" stroke-width="2"/>
-  <g fill="#22d3ee" opacity="0.85">
-    <rect class="bar" x="120" y="118" width="12" height="84" rx="6"/>
-    <rect class="bar" x="146" y="96" width="12" height="128" rx="6" style="animation-delay:.2s"/>
-    <rect class="bar" x="172" y="130" width="12" height="60" rx="6" style="animation-delay:.4s"/>
-    <rect class="bar" x="1016" y="130" width="12" height="60" rx="6" style="animation-delay:.3s"/>
-    <rect class="bar" x="1042" y="96" width="12" height="128" rx="6" style="animation-delay:.5s"/>
-    <rect class="bar" x="1068" y="118" width="12" height="84" rx="6" style="animation-delay:.1s"/>
+  <g clip-path="url(#clip)">
+    <rect width="1200" height="340" fill="url(#bg)"/>
+    <rect width="1200" height="340" fill="url(#g1)"/>
+    <rect width="1200" height="340" fill="url(#g2)"/>
+    <rect class="shine" x="0" y="0" width="180" height="340" fill="#ffffff" opacity="0.07"/>
+    <g stroke="#22d3ee" stroke-width="1.5" opacity="0.25">
+      <path d="M60 70 H210 V120"/><path d="M1140 270 H990 V220"/><path d="M90 290 H240"/><path d="M1110 55 H960"/>
+    </g>
+    <g fill="#22d3ee" opacity="0.7"><circle cx="60" cy="70" r="5"/><circle cx="1140" cy="270" r="5"/><circle cx="90" cy="290" r="4"/><circle cx="1110" cy="55" r="4"/></g>
   </g>
-  <text class="f" x="92" y="72" font-family="Consolas,monospace" font-size="30" fill="#38bdf8" opacity="0.8">हिंदी → English</text>
-  <text class="f2" x="930" y="72" font-family="Consolas,monospace" font-size="30" fill="#38bdf8" opacity="0.8">any language</text>
-  <text x="600" y="150" text-anchor="middle" font-family="'Segoe UI',Arial,sans-serif" font-size="72" font-weight="800" fill="url(#t)">AI Video Dubbing System</text>
-  <text x="600" y="212" text-anchor="middle" font-family="'Segoe UI',Arial,sans-serif" font-size="30" font-weight="600" fill="#e2e8f0">Whisper translation · Neural voice · Timing-matched audio</text>
-  <text x="600" y="266" text-anchor="middle" font-family="'Segoe UI',Arial,sans-serif" font-size="23" fill="#94a3b8">YouTube link in — English-dubbed MP4, subtitles and transcript out</text>
+  <rect x="12" y="12" width="1176" height="316" rx="24" fill="none" stroke="#1e6f8e" stroke-width="2"/>
+  <g class="float">
+    <circle cx="600" cy="82" r="34" fill="#082f49" stroke="#22d3ee" stroke-width="3"/>
+    <path d="M588 64 L620 82 L588 100 Z" fill="#22d3ee"/>
+  </g>
+  <text x="600" y="186" text-anchor="middle" font-family="'Segoe UI',Arial,sans-serif" font-size="74" font-weight="800" fill="url(#t)">AI Video Dubbing System</text>
+  <text x="600" y="238" text-anchor="middle" font-family="'Segoe UI',Arial,sans-serif" font-size="29" font-weight="600" fill="#e2e8f0">Any language → English · Whisper · Neural Voice · Perfect Timing</text>
+  <g fill="#22d3ee">
+    <rect class="bar" x="470" y="272" width="11" height="36" rx="5" opacity=".6"/>
+    <rect class="bar" x="495" y="260" width="11" height="60" rx="5" style="animation-delay:.12s"/>
+    <rect class="bar" x="520" y="278" width="11" height="24" rx="5" opacity=".8" style="animation-delay:.24s"/>
+    <rect class="bar" x="545" y="264" width="11" height="52" rx="5" style="animation-delay:.36s"/>
+    <rect class="bar" x="570" y="272" width="11" height="36" rx="5" opacity=".7" style="animation-delay:.48s"/>
+    <rect class="bar" x="595" y="258" width="11" height="64" rx="5" style="animation-delay:.6s"/>
+    <rect class="bar" x="620" y="272" width="11" height="36" rx="5" opacity=".7" style="animation-delay:.48s"/>
+    <rect class="bar" x="645" y="264" width="11" height="52" rx="5" style="animation-delay:.36s"/>
+    <rect class="bar" x="670" y="278" width="11" height="24" rx="5" opacity=".8" style="animation-delay:.24s"/>
+    <rect class="bar" x="695" y="260" width="11" height="60" rx="5" style="animation-delay:.12s"/>
+    <rect class="bar" x="720" y="272" width="11" height="36" rx="5" opacity=".6"/>
+  </g>
 </svg>
