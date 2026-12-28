@@ -8,6 +8,7 @@
 <img src="https://img.shields.io/badge/Whisper-Speech%20AI-000000?style=for-the-badge&logo=openai&logoColor=white" alt="Whisper" />
 <img src="https://img.shields.io/badge/edge--tts-Neural%20Voice-0e75b6?style=for-the-badge" alt="edge-tts" />
 <img src="https://img.shields.io/badge/ffmpeg-Audio%20Pipeline-007808?style=for-the-badge&logo=ffmpeg&logoColor=white" alt="ffmpeg" />
+<img src="https://github.com/Aadarsh-Rajput/AI-Video-Dubbing-System/actions/workflows/daily-checks.yml/badge.svg" alt="Daily project checks" />
 <img src="https://img.shields.io/badge/License-MIT-e8830c?style=for-the-badge" alt="MIT License" />
 
 </div>
