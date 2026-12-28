@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="AI Video Dubbing System">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#030d18"/><stop offset="0.55" stop-color="#07263f"/><stop offset="1" stop-color="#04182c"/></linearGradient>
+    <linearGradient id="t" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#22d3ee"/><stop offset="0.55" stop-color="#e0f7ff"/><stop offset="1" stop-color="#38bdf8"/></linearGradient>
+    <style>.f{animation:floatY 5s ease-in-out infinite}.f2{animation:floatY 7s ease-in-out infinite reverse}@keyframes floatY{0%,100%{transform:translateY(0)}50%{transform:translateY(-12px)}}.bar{animation:eq 1.2s ease-in-out infinite alternate;transform-origin:center}@keyframes eq{from{transform:scaleY(.35)}to{transform:scaleY(1)}}</style>
+  </defs>
+  <rect width="1200" height="320" fill="url(#bg)"/>
+  <rect x="10" y="10" width="1180" height="300" rx="22" fill="none" stroke="#164e63" stroke-width="2"/>
+  <g fill="#22d3ee" opacity="0.85">
+    <rect class="bar" x="120" y="118" width="12" height="84" rx="6"/>
+    <rect class="bar" x="146" y="96" width="12" height="128" rx="6" style="animation-delay:.2s"/>
+    <rect class="bar" x="172" y="130" width="12" height="60" rx="6" style="animation-delay:.4s"/>
+    <rect class="bar" x="1016" y="130" width="12" height="60" rx="6" style="animation-delay:.3s"/>
+    <rect class="bar" x="1042" y="96" width="12" height="128" rx="6" style="animation-delay:.5s"/>
+    <rect class="bar" x="1068" y="118" width="12" height="84" rx="6" style="animation-delay:.1s"/>
+  </g>
+  <text class="f" x="92" y="72" font-family="Consolas,monospace" font-size="30" fill="#38bdf8" opacity="0.8">हिंदी → English</text>
+  <text class="f2" x="930" y="72" font-family="Consolas,monospace" font-size="30" fill="#38bdf8" opacity="0.8">any language</text>
+  <text x="600" y="150" text-anchor="middle" font-family="'Segoe UI',Arial,sans-serif" font-size="72" font-weight="800" fill="url(#t)">AI Video Dubbing System</text>
+  <text x="600" y="212" text-anchor="middle" font-family="'Segoe UI',Arial,sans-serif" font-size="30" font-weight="600" fill="#e2e8f0">Whisper translation · Neural voice · Timing-matched audio</text>
+  <text x="600" y="266" text-anchor="middle" font-family="'Segoe UI',Arial,sans-serif" font-size="23" fill="#94a3b8">YouTube link in — English-dubbed MP4, subtitles and transcript out</text>
+</svg>

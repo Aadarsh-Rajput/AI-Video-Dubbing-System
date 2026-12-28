@@ -1,0 +1,20 @@
+# Download YouTube videos. The extras matter: [default] adds yt-dlp's
+# JavaScript challenge solver and [deno] adds the Deno runtime it runs on.
+# Without them, current YouTube downloads can fail with HTTP 403.
+yt-dlp[default,deno]>=2025.11.12
+
+# Transcribe + translate speech to English (fast CPU inference).
+# This pulls in ctranslate2; the Whisper model itself (~500 MB for
+# "small") downloads automatically on first run and is then cached.
+# PyAV 19 removed an argument faster-whisper 1.2.1 still passes to
+# av.open(), so keep PyAV below 19 until a fixed faster-whisper release.
+faster-whisper>=1.2,<2
+av>=14,<19
+
+# Natural English text-to-speech (free, no API key; needs internet)
+edge-tts>=6.1.0
+
+# Note: ffmpeg is a system tool, not a pip package.
+#   Windows : winget install Gyan.FFmpeg
+#   macOS   : brew install ffmpeg
+#   Ubuntu  : sudo apt install ffmpeg

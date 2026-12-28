@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Dubbing intermediates and outputs (large; regenerate by re-running)
+.dubbing_cache/
+outputs/
+*.mp4
+*.mkv
+*.webm
+*.wav
+*.mp3
+*.srt
+*.report.json
+*.transcript.json
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
