@@ -1,0 +1,39 @@
+name: Daily project checks
+
+on:
+  schedule:
+    - cron: "30 3 * * *" # 09:00 IST every day
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Compile all Python files
+        run: python -m compileall -q dubbing tests
+      - name: Run unit tests
+        run: python -m unittest discover -s tests -v
+      - name: Update status file
+        run: |
+          {
+            echo "# Project status"
+            echo
+            echo "- Last checked: $(date -u '+%Y-%m-%d %H:%M UTC') (09:00 IST daily)"
+            echo "- Python compile check: passed"
+            echo "- Unit tests: passed"
+            echo "- Checked automatically by GitHub Actions"
+          } > STATUS.md
+      - name: Commit status update
+        run: |
+          git config user.name "Aadarsh Rajput"
+          git config user.email "rajputaadarsh48@gmail.com"
+          git add STATUS.md
+          git diff --cached --quiet || git commit -m "Daily checks: tests passing ($(date -u '+%Y-%m-%d'))"
+          git push
